@@ -1,5 +1,6 @@
 text= input("enter a string:")
-if text==text[::-1]:
+rev=text[::-1]
+if text==rev:
     print("p")
 else:
     print("no p")
